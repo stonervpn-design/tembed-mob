@@ -59,3 +59,6 @@ sdkconfig.bak_ble
 build_pid.txt
 build_test_marker.txt
 test_build.bat
+
+# Snapshot copies of merged images (e.g. *-merged.prev.bin)
+*.prev.bin
